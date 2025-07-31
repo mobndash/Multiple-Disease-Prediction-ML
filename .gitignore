@@ -1,35 +1,55 @@
+# .gitignore
+
 # Python
 __pycache__/
 *.py[cod]
-*.egg
-*.egg-info/
-dist/
-build/
+*.pyo
+*.pyd
 
-# Jupyter Notebook Checkpoints
-.ipynb_checkpoints/
+# Virtual environments
+venv/
+env/
+.disease_pred_venv/
+disease_pred_venv/
 
-# VS Code
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints
+
+# VSCode files
 .vscode/
 
-# Environment
-.env
-.venv/
-env/
-venv/
-
-# Model & Log Files
-*.h5
-*.pkl
-*.joblib
-*.log
-
-# OS/System
+# OS files
 .DS_Store
 Thumbs.db
 
-# Streamlit
-.streamlit/config.toml
+# Logs
+*.log
 
-# IDEs
-.idea/
+# Compiled C extensions
+*.so
+
+# Large data/model files (optional)
+*.h5
+*.pkl
+*.joblib
+*.sav
+
+# Environment files
+.env
+
+# Ignore virtual environment
+disease_pred_venv/
+venv/
+
+# Ignore model binaries
+models/
+*.pkl
+*.joblib
+*.h5
+
+# Ignore all DLLs
+*.dll
+
+# Ignore Streamlit cache (optional)
+.streamlit/
+__pycache__/
