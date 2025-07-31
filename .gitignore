@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg
+*.egg-info/
+dist/
+build/
+
+# Jupyter Notebook Checkpoints
+.ipynb_checkpoints/
+
+# VS Code
+.vscode/
+
+# Environment
+.env
+.venv/
+env/
+venv/
+
+# Model & Log Files
+*.h5
+*.pkl
+*.joblib
+*.log
+
+# OS/System
+.DS_Store
+Thumbs.db
+
+# Streamlit
+.streamlit/config.toml
+
+# IDEs
+.idea/
